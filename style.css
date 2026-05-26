@@ -1,0 +1,844 @@
+/* ==========================================================================
+   CSS VARIABLES (:root) - WARNA YANG DAPAT DISESUAIKAN OLEH MAHASISWA
+   ========================================================================== */
+:root {
+    /* PLACEHOLDER WARNA UTAMA - Silakan ganti kode hex warna di bawah jika ingin kustomisasi */
+    --primary-color: #DF2C14;       /* Merah agak gelap - Semangat membara & Ketekunan */
+    --secondary-color: #6CACE4;     /* Biru cerah - Kesan ramah & edukatif */
+    --accent-color: #F9A825;        /* Kuning keemasan - Highlight & Semangat belajar */
+    --bg-primary: #F5F7FA;          /* Abu terang - Bersih & Nyaman di mata */
+    --bg-card: #FFFFFF;             /* Putih - Fokus ke konten materi */
+    --text-primary: #212121;        /* Hitam keabu - Jelas & Mudah dibaca */
+    --text-secondary: #616161;      /* Abu sedang - Untuk deskripsi/sub-judul */
+    
+    /* Layout Variables */
+    --max-width: 1100px;
+    --border-radius: 12px;
+    --border-radius-round: 50%;
+    --transition: all 0.3s ease;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    --box-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ==========================================================================
+   BASE & RESET STYLES (Pengaturan Dasar Halaman)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+}
+
+body {
+    line-height: 1.6;
+    padding-top: 70px; /* Memberi ruang untuk navbar fixed */
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-header h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.img-responsive {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+}
+
+.card-shadow {
+    box-shadow: var(--box-shadow);
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Fallback jika gambar gagal dimuat */
+.image-error-fallback {
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    min-height: 180px;
+    border-radius: var(--border-radius);
+    color: var(--text-secondary);
+    border: 2px dashed #bdbdbd;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   BUTTONS (Tombol Konten)
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: transparent;
+    border-color: var(--secondary-color);
+    color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #212121;
+}
+
+.btn-accent:hover {
+    background-color: transparent;
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.btn-outline:hover {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.btn-large {
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+}
+
+/* ==========================================================================
+   CARDS & GRIDS
+   ========================================================================== */
+.card {
+    background-color: var(--bg-card);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--box-shadow-hover);
+}
+
+.card-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* ==========================================================================
+   NAVBAR (Navigasi Atas)
+   ========================================================================== */
+.navbar {
+    background-color: var(--bg-card);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    z-index: 1000;
+}
+
+.navbar-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+    position: relative;
+    padding: 5px 0;
+}
+
+.nav-item:hover, .nav-item.active {
+    color: var(--primary-color);
+}
+
+.nav-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 22px;
+    height: 16px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 2px;
+    background-color: var(--text-primary);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hero-section {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid rgba(0,0,0,0.02);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    min-height: calc(75vh - 70px);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.hero-content .tagline {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.hero-content .description {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.main-mockup {
+    max-width: 100%;
+    max-height: 380px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow-hover);
+}
+
+/* ==========================================================================
+   MASALAH SECTION
+   ========================================================================== */
+.masalah-section {
+    background-color: var(--bg-primary);
+}
+
+.masalah-card {
+    border-top: 4px solid var(--primary-color);
+}
+
+.card-icon {
+    width: 36px;
+    height: 36px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: var(--border-radius-round);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.target-pengguna-box {
+    margin-top: 40px;
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.target-pengguna-box h3 {
+    margin-bottom: 15px;
+    border-left: 4px solid var(--secondary-color);
+    padding-left: 12px;
+}
+
+.target-list {
+    padding-left: 20px;
+}
+
+.target-list li {
+    margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   SOLUSI SECTION
+   ========================================================================== */
+.solusi-section {
+    background-color: var(--bg-card);
+}
+
+.solusi-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.solusi-text {
+    flex: 1.3;
+}
+
+.solusi-text p {
+    margin-bottom: 15px;
+}
+
+.solusi-text h3 {
+    margin: 25px 0 15px 0;
+    color: var(--primary-color);
+}
+
+.pilar-container {
+    background-color: var(--bg-primary);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+}
+
+.pilar-item {
+    margin-bottom: 20px;
+}
+
+.pilar-item:last-child {
+    margin-bottom: 0;
+}
+
+.pilar-item h4 {
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.sub-materi-list {
+    padding-left: 20px;
+    margin-top: 8px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.sub-materi-list li {
+    margin-bottom: 5px;
+}
+
+.manfaat-list {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.manfaat-list li {
+    margin-bottom: 8px;
+}
+
+.solusi-image {
+    flex: 0.9;
+    position: sticky;
+    top: 100px;
+}
+
+/* ==========================================================================
+   FITUR SECTION
+   ========================================================================== */
+.fitur-section {
+    background-color: var(--bg-primary);
+}
+
+.fitur-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.fitur-icon-box {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.primary-bg { background-color: var(--primary-color); color: #ffffff; }
+.secondary-bg { background-color: var(--secondary-color); color: #ffffff; }
+.accent-bg { background-color: var(--accent-color); color: #212121; }
+.dark-bg { background-color: #333333; color: #ffffff; }
+
+.fitur-card h3 {
+    margin-bottom: 6px;
+    font-size: 1.15rem;
+}
+
+/* ==========================================================================
+   AKSES PRODUK / DEMO
+   ========================================================================== */
+.akses-section {
+    background-color: var(--bg-card);
+}
+
+.akses-box {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 50px 30px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    box-shadow: var(--box-shadow-hover);
+}
+
+.akses-box h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.akses-box p {
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.akses-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.akses-note {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+/* ==========================================================================
+   TIM SECTION
+   ========================================================================== */
+.tim-section {
+    background-color: var(--bg-primary);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.avatar-wrapper {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 15px auto;
+    border-radius: var(--border-radius-round);
+    overflow: hidden;
+    border: 3px solid var(--secondary-color);
+    background-color: #e0e0e0;
+}
+
+.team-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.team-card:hover .team-avatar {
+    transform: scale(1.08);
+}
+
+.team-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+}
+
+.team-card .role {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.main-footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-info h3 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.footer-text-secondary {
+    color: #cccccc;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.footer-meta {
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   ANIMASI SCROLL REVEAL (Efek Memudar)
+   ========================================================================== */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================================================
+   LMS MINI STYLES (belajar.html)
+   ========================================================================== */
+.lms-body {
+    background-color: var(--bg-primary);
+}
+
+.lms-container {
+    display: flex;
+    gap: 30px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.lms-sidebar {
+    flex: 1;
+    background-color: var(--bg-card);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    position: sticky;
+    top: 90px;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+}
+
+.sidebar-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--bg-primary);
+}
+
+.bab-menu {
+    list-style: none;
+}
+
+.bab-item {
+    margin-bottom: 15px;
+}
+
+.bab-toggle {
+    width: 100%;
+    text-align: left;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    padding: 4px 0;
+}
+
+.subbab-menu {
+    list-style: none;
+    padding-left: 12px;
+    margin-top: 4px;
+    border-left: 1px solid #e0e0e0;
+}
+
+.subbab-link {
+    display: block;
+    padding: 3px 0;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.subbab-link:hover, .subbab-link.active {
+    color: var(--secondary-color);
+}
+
+.lms-content {
+    flex: 2.5;
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.materi-header {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 12px;
+}
+
+.materi-header h2 {
+    color: var(--text-primary);
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+}
+
+.materi-meta {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.placeholder-box {
+    background-color: var(--bg-primary);
+    border: 2px dashed var(--secondary-color);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.embed-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    border-radius: var(--border-radius);
+    margin-top: 15px;
+}
+
+.embed-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ==========================================================================
+   MEDIA QUERIES (Responsif Mobile)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 10px;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .solusi-wrapper {
+        flex-direction: column;
+    }
+    
+    .solusi-image {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .card-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px;
+    }
+    .navbar {
+        height: 60px;
+    }
+    .menu-toggle {
+        display: flex;
+    }
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 60px);
+        background-color: var(--bg-card);
+        flex-direction: column;
+        align-items: center;
+        padding-top: 30px;
+        gap: 25px;
+        transition: var(--transition);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+    
+    .nav-links.active {
+        left: 0;
+    }
+    
+    .menu-toggle.active .bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-toggle.active .bar:nth-child(2) { opacity: 0; }
+    .menu-toggle.active .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    
+    .card-grid-3, .card-grid-2, .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-content h1 { font-size: 1.9rem; }
+    .hero-content .tagline { font-size: 1.15rem; }
+    
+    .lms-container {
+        flex-direction: column;
+    }
+    .lms-sidebar {
+        width: 100%;
+        position: static;
+        max-height: none;
+    }
+}

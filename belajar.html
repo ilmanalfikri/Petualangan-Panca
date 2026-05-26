@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Belajar - Petualangan Pancasila</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS tambahan untuk sistem Tab LMS */
+        .bab-content {
+            display: none;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        .bab-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .resource-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--secondary-color);
+            color: #ffffff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+        .resource-btn:hover {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+        .materi-body h3 {
+            color: var(--primary-color);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--bg-primary);
+            padding-bottom: 5px;
+        }
+        .materi-body p, .materi-body li {
+            margin-bottom: 10px;
+            color: var(--text-primary);
+            text-align: justify;
+        }
+        .materi-list {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body class="lms-body">
+
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">Petualangan <span>Pancasila</span></a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Kembali ke Beranda</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="padding-bottom: 0;">
+        <div class="card" style="margin-bottom: 25px; border-left: 5px solid var(--secondary-color);">
+            <h1 style="font-size: 1.6rem; margin-bottom: 8px;">Memahami & Menjelajahi Nilai Luhur Bangsa</h1>
+            <p style="color: var(--text-secondary);">Modul pembelajaran interaktif mengenai sejarah dan penerapan nilai-nilai Pancasila di lingkungan sekolah.</p>
+        </div>
+    </div>
+
+    <main class="lms-container">
+        
+        <aside class="lms-sidebar">
+            <div class="sidebar-title">Daftar Modul Bab</div>
+            <ul class="bab-menu">
+                
+                <li class="bab-item">
+                    <div class="bab-toggle">Bab 1: MENGENAL PANCASILA</div>
+                    <ul class="subbab-menu">
+                        <li><a href="#" class="subbab-link active" onclick="showContent('bab1', this); return false;">1.1 - 1.5 Pengenalan Pancasila</a></li>
+                    </ul>
+                </li>
+
+                <li class="bab-item">
+                    <div class="bab-toggle">Bab 2: SEJARAH PANCASILA</div>
+                    <ul class="subbab-menu">
+                        <li><a href="#" class="subbab-link" onclick="showContent('bab2', this); return false;">2.1 - 2.4 Lahirnya Pancasila</a></li>
+                    </ul>
+                </li>
+
+                <li class="bab-item">
+                    <div class="bab-toggle">Bab 3: LAMBANG PANCASILA</div>
+                    <ul class="subbab-menu">
+                        <li><a href="#" class="subbab-link" onclick="showContent('bab3', this); return false;">3.1 - 3.5 Makna Simbol</a></li>
+                    </ul>
+                </li>
+
+                <li class="bab-item">
+                    <div class="bab-toggle">Bab 4: MENJADI SISWA PANCASILA</div>
+                    <ul class="subbab-menu">
+                        <li><a href="#" class="subbab-link" onclick="showContent('bab4', this); return false;">4.1 - 4.6 Penerapan di Sekolah</a></li>
+                    </ul>
+                </li>
+                
+                <li class="bab-item">
+                    <div class="bab-toggle">Aktivitas & Evaluasi</div>
+                    <ul class="subbab-menu">
+                        <li><a href="#" class="subbab-link" onclick="showContent('games', this); return false;">Game Edukasi & Kuis Akhir</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </aside>
+
+        <article class="lms-content">
+            
+            <div id="bab1" class="bab-content active">
+                <div class="materi-header">
+                    <span class="badge">Bab 1</span>
+                    <h2>MENGENAL PANCASILA [cite: 2]</h2>
+                </div>
+                <div class="materi-body">
+                    <h3>Subbab 1.1: APA ITU PANCASILA? [cite: 3]</h3>
+                    <p>Pancasila adalah dasar negara Indonesia yang menjadi pondasi utama bangsa. [cite: 4] Pancasila berfungsi sebagai pedoman hidup bagi seluruh rakyat Indonesia dalam bertingkah laku. [cite: 5] Kita harus mengikuti nilai-nilai Pancasila dalam kehidupan sehari-hari agar dapat mewujudkan kehidupan yang rukun, damai, aman, dan saling menghormati di tengah keberagaman. [cite: 6]</p>
+
+                    <h3>Subbab 1.2: ARTI KATA PANCASILA [cite: 7]</h3>
+                    <p>Secara kebahasaan, kata Pancasila berasal dari bahasa Sanskerta, yaitu bahasa kuno yang digunakan di Nusantara pada masa lampau. [cite: 8] Kata ini terdiri dari dua susunan kata: [cite: 9]</p>
+                    <ul class="materi-list">
+                        <li>"Panca" yang berarti lima. [cite: 10]</li>
+                        <li>"Sila" yang berarti dasar, aturan, atau asas perilaku yang baik. [cite: 11]</li>
+                    </ul>
+                    <p>Jadi, Pancasila memiliki arti lima dasar yang digunakan sebagai aturan dan pedoman hidup oleh bangsa Indonesia. [cite: 12]</p>
+
+                    <h3>Subbab 1.3: LIMA SILA PANCASILA [cite: 13]</h3>
+                    <p>Pancasila terdiri dari lima sila yang berbunyi: [cite: 14]</p>
+                    <ol class="materi-list">
+                        <li>Ketuhanan Yang Maha Esa [cite: 15]</li>
+                        <li>Kemanusiaan yang Adil dan Beradab [cite: 16]</li>
+                        <li>Persatuan Indonesia [cite: 17]</li>
+                        <li>Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan [cite: 18]</li>
+                        <li>Keadilan Sosial bagi Seluruh Rakyat Indonesia [cite: 19]</li>
+                    </ol>
+                    <p>Kelima sila ini merupakan satu kesatuan utuh yang harus kita pelajari, pahami, dan lakukan dalam kehidupan sehari-hari. [cite: 20]</p>
+
+                    <h3>Subbab 1.4: MENGAPA PANCASILA PENTING? [cite: 21]</h3>
+                    <p>Pancasila sangat penting bagi bangsa Indonesia karena posisinya sebagai dasar negara dan pandangan hidup bangsa. [cite: 22] Tanpa dasar negara yang kuat, suatu bangsa akan mudah terpecah belah. [cite: 23] Pancasila penting karena mengajarkan kita nilai-nilai luhur seperti rajin beribadah, menghormati hak orang lain, menjaga persatuan, suka bermusyawarah untuk mufakat, dan bersikap adil kepada semua orang tanpa membeda-bedakan. [cite: 24]</p>
+
+                    <h3>Subbab 1.5: CONTOH PENERAPAN PANCASILA [cite: 25]</h3>
+                    <p>Penerapan Pancasila dapat dimulai dari lingkungan terdekat kita, yaitu sekolah. Contoh sikap yang mencerminkan Pancasila di sekolah antara lain: [cite: 26]</p>
+                    <ul class="materi-list">
+                        <li>Berdoa bersama sebelum dan sesudah belajar. [cite: 27]</li>
+                        <li>Membantu teman yang sedang mengalami kesulitan memahami pelajaran. [cite: 28]</li>
+                        <li>Bermain dengan rukun saat jam istirahat tanpa memandang perbedaan. [cite: 29]</li>
+                        <li>Menghargai pendapat teman saat berdiskusi kelompok. [cite: 30]</li>
+                        <li>Berbagi makanan atau alat tulis dengan sesama teman yang membutuhkan. [cite: 31]</li>
+                    </ul>
+                    <p>Dengan melakukan hal-hal tersebut, kita telah belajar menjadi siswa yang baik dan berkarakter Pancasila. [cite: 32]</p>
+
+                    <a href="https://www.canva.com/design/DAHI0E_eAVQ/qVpItjmcRm4_ZYN9IrRHxw/view" target="_blank" class="resource-btn">Buka Materi Interaktif Canva (Bab 1)</a> [cite: 33]
+
+                    <div class="placeholder-box" style="margin-top: 30px;">
+                        <h4 style="margin-bottom: 10px;">Video Pembelajaran: Pancasila sebagai Dasar Negara [cite: 108]</h4>
+                        <div class="embed-container">
+                            <iframe src="https://www.youtube.com/embed/-yNM0iVrJT8" title="Pancasila sebagai Dasar Negara" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bab2" class="bab-content">
+                <div class="materi-header">
+                    <span class="badge">Bab 2</span>
+                    <h2>SEJARAH PANCASILA [cite: 34]</h2>
+                </div>
+                <div class="materi-body">
+                    <h3>Subbab 2.1: LAHIRNYA PANCASILA [cite: 35]</h3>
+                    <p>Pancasila lahir melalui proses pemikiran mendalam para tokoh bangsa dalam sidang BPUPKI ( Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia ). [cite: 36] Pancasila lahir pada tanggal 1 Juni 1945. Pada momen tersebut, Ir. [cite: 37] Soekarno menyampaikan pidato mengenai usulan dasar negara Indonesia merdeka yang dinamakan Pancasila. [cite: 38] Oleh karena itu, setiap tanggal 1 Juni diperingati oleh bangsa Indonesia sebagai Hari Lahir Pancasila. [cite: 39]</p>
+
+                    <h3>Subbab 2.2: TOKOH PERUMUS PANCASILA [cite: 40]</h3>
+                    <p>Ada banyak tokoh bangsa yang terlibat dalam merumuskan dasar negara, namun ada tiga tokoh utama yang memberikan usulan dasar negara secara lisan maupun tertulis dalam sidang BPUPKI, yaitu: [cite: 41]</p>
+                    <ul class="materi-list">
+                        <li>Prof. Mr. Mohammad Yamin (mengajukan usulan pada 29 Mei 1945) [cite: 42]</li>
+                        <li>Prof. Dr. Mr. Soepomo (mengajukan usulan pada 31 Mei 1945) [cite: 43]</li>
+                        <li>Ir. Soekarno (mengajukan usulan dan memberi nama Pancasila pada 1 Juni 1945) [cite: 44]</li>
+                    </ul>
+
+                    <h3>Subbab 2.3: PANCASILA DISAHKAN [cite: 45]</h3>
+                    <p>Setelah mengalami pembahasan lebih lanjut dan penyempurnaan oleh Panitia Sembilan, Pancasila akhirnya disahkan secara resmi sebagai dasar negara pada tanggal 18 Agustus 1945 oleh PPKI ( Panitia Persiapan Kemerdekaan Indonesia ). [cite: 46] Rumusan Pancasila yang sah ini tercantum dalam pembukaan Undang-Undang Dasar (UUD) 1945 dan digunakan sebagai hukum dasar tertinggi negara sampai sekarang. [cite: 47]</p>
+
+                    <h3>Subbab 2.4: PENTINGNYA MENGETAHUI SEJARAH PANCASILA [cite: 48]</h3>
+                    <p>Mengetahui sejarah perumusan Pancasila sangat penting bagi kita sebagai generasi muda. [cite: 49] Dengan memahami sejarahnya, kita bisa lebih menghargai perjuangan, pengorbanan, dan kerja keras para pahlawan bangsa. [cite: 50] Hal ini juga menumbuhkan rasa cinta yang mendalam terhadap tanah air Indonesia serta memotivasi kita untuk terus menjaga persatuan dan kesatuan bangsa. [cite: 51]</p>
+
+                    <a href="https://www.canva.com/design/DAHJ44m4jn8/Cy4P4mAlczXdiVCMaLBAzw/view" target="_blank" class="resource-btn">Buka Materi Interaktif Canva (Bab 2)</a> [cite: 52]
+
+                    <div class="placeholder-box" style="margin-top: 30px;">
+                        <h4 style="margin-bottom: 10px;">Video Pembelajaran: Sejarah Lahirnya Pancasila [cite: 109]</h4>
+                        <div class="embed-container">
+                            <iframe src="https://www.youtube.com/embed/ovxWStOEMgo" title="Sejarah Lahirnya Pancasila" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bab3" class="bab-content">
+                <div class="materi-header">
+                    <span class="badge">Bab 3</span>
+                    <h2>LAMBANG PANCASILA [cite: 53]</h2>
+                </div>
+                <div class="materi-body">
+                    <h3>Subbab 3.1: GARUDA PANCASILA SEBAGAI LAMBANG NEGARA [cite: 54]</h3>
+                    <p>Lambang negara Indonesia adalah Garuda Pancasila. Burung Garuda dipilih karena melambangkan kekuatan, kemegahan, persatuan, dan kebesaran bangsa Indonesia. [cite: 55] Pada dada burung Garuda terdapat sebuah perisai menyerupai jantung yang melambangkan perjuangan dan perlindungan diri. [cite: 56] Di dalam perisai tersebut, terdapat lima simbol yang mewakili masing-masing sila dalam Pancasila. [cite: 57]</p>
+
+                    <h3>Subbab 3.2: SIMBOL SILA PERTAMA DAN KEDUA [cite: 58]</h3>
+                    <p>Sila Pertama (Bintang): Dilambangkan dengan simbol Bintang Emas bersudut lima dengan latar belakang hitam. [cite: 59] Bintang melambangkan cahaya rohani dari Tuhan Yang Maha Esa yang menerangi kehidupan seluruh umat manusia. [cite: 60]</p>
+                    <p>Sila Kedua (Rantai): Dilambangkan dengan simbol Rantai yang disusun atas mata rantai berbentuk segi empat (melambangkan laki-laki) dan lingkaran (melambangkan perempuan) yang saling berkaitan. [cite: 61] Rantai ini menunjukkan hubungan antarmanusia yang saling membutuhkan, bersatu, dan saling membantu. [cite: 62]</p>
+
+                    <h3>Subbab 3.3: SIMBOL SILA KETIGA DAN KEEMPAT [cite: 63]</h3>
+                    <p>Sila Ketiga (Pohon Beringin): Dilambangkan dengan simbol Pohon Beringin. Pohon beringin memiliki sifat yang besar, rindang, dan berdaun lebat, yang diartikan sebagai tempat berteduh dan perlindungan bagi seluruh rakyat Indonesia. [cite: 64] Akar tunggang dan sulur yang menjalar mencerminkan keragaman suku dan budaya namun tetap menyatu di bawah nama Indonesia. [cite: 65]</p>
+                    <p>Sila Keempat (Kepala Banteng): Dilambangkan dengan simbol Kepala Banteng. Banteng dikenal sebagai hewan sosial yang suka berkumpul dan berkoloni. [cite: 66] Hal ini melambangkan prinsip musyawarah, di mana orang-orang berkumpul bersama untuk berdiskusi, bertukar pikiran, dan mengambil keputusan bersama. [cite: 67]</p>
+
+                    <h3>Subbab 3.4: SIMBOL SILA KELIMA [cite: 68]</h3>
+                    <p>Sila Kelima (Padi dan Kapas): Dilambangkan dengan simbol Padi dan Kapas. [cite: 69] Padi melambangkan pangan (makanan pokok) dan kapas melambangkan sandang (pakaian). [cite: 70] Kedua hal ini merupakan kebutuhan pokok dasar bagi setiap manusia untuk bertahan hidup. [cite: 71] Simbol ini menunjukkan tujuan negara untuk menciptakan keadilan sosial dan kemakmuran bagi seluruh rakyat secara merata tanpa memandang status. [cite: 72]</p>
+
+                    <h3>Subbab 3.5: BHINNEKA TUNGGAL IKA [cite: 73]</h3>
+                    <p>Pada bagian bawah lambang negara, kaki burung Garuda tampak mencengkeram seutas pita putih yang bertuliskan "Bhinneka Tunggal Ika". [cite: 74] Semboyan kuno ini memiliki arti "Berbeda-beda tetapi tetap satu". Semboyan ini mengingatkan kita semua bahwa meskipun bangsa Indonesia terdiri dari beragam suku, ras, bahasa daerah, adat istiadat, dan agama, kita semua tetap satu kesatuan yang utuh sebagai bangsa Indonesia. [cite: 75]</p>
+
+                    <a href="https://www.canva.com/design/DAHI0VglLu4/U3TW2bHkOxc5WgIZpF2pXA/view" target="_blank" class="resource-btn">Buka Materi Interaktif Canva (Bab 3)</a> [cite: 76]
+
+                    <div class="placeholder-box" style="margin-top: 30px;">
+                        <h4 style="margin-bottom: 10px;">Video Pembelajaran: Lambang dan Simbol Pancasila [cite: 110]</h4>
+                        <div class="embed-container">
+                            <iframe src="https://www.youtube.com/embed/-vbwtYLZcRQ" title="Lambang dan Simbol Pancasila" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bab4" class="bab-content">
+                <div class="materi-header">
+                    <span class="badge">Bab 4</span>
+                    <h2>MENJADI SISWA PANCASILA [cite: 77]</h2>
+                </div>
+                <div class="materi-body">
+                    <h3>Subbab 4.1: KARAKTER SISWA PANCASILA [cite: 78]</h3>
+                    <p>Menjadi siswa Pancasila berarti bersedia menerapkan nilai-nilai luhur Pancasila dalam kehidupan sehari-hari di sekolah. [cite: 79] Karakter siswa Pancasila ditunjukkan melalui sikap yang rajin belajar, bertutur kata sopan, berlaku jujur, disiplin, bertanggung jawab, serta memiliki rasa empati dan saling menghormati terhadap teman maupun bapak/ibu guru. [cite: 80]</p>
+
+                    <h3>Subbab 4.2: PENERAPAN SILA PERTAMA DI SEKOLAH [cite: 81]</h3>
+                    <p>Siswa dapat menerapkan nilai sila pertama di lingkungan sekolah melalui tindakan nyata, seperti: [cite: 82]</p>
+                    <ul class="materi-list">
+                        <li>Membiasakan diri berdoa dengan khidmat sebelum memulai dan setelah mengakhiri pelajaran di kelas. [cite: 83]</li>
+                        <li>Menghormati teman yang sedang menjalankan ibadah atau puasa. [cite: 84]</li>
+                        <li>Tidak memaksakan keyakinan agama sendiri kepada teman lain yang berbeda keyakinan. [cite: 85]</li>
+                    </ul>
+
+                    <h3>Subbab 4.3: PENERAPAN SILA KEDUA DI SEKOLAH [cite: 86]</h3>
+                    <p>Nilai kemanusiaan pada sila kedua dapat diterapkan di sekolah dengan cara: [cite: 87]</p>
+                    <ul class="materi-list">
+                        <li>Bersikap ramah dan sopan kepada guru, staf sekolah, serta teman-teman. [cite: 88]</li>
+                        <li>Menolong teman yang sedang kesulitan, misalnya meminjamkan alat tulis atau menjenguk teman yang sakit. [cite: 89]</li>
+                        <li>Menjauhkan diri dari segala bentuk perundungan ( bullying ), baik berupa ejekan kata-kata maupun tindakan fisik. [cite: 90]</li>
+                    </ul>
+
+                    <h3>Subbab 4.4: PENERAPAN SILA KETIGA DI SEKOLAH [cite: 91]</h3>
+                    <p>Nilai persatuan pada sila ketiga dapat diwujudkan di lingkungan sekolah dengan cara: [cite: 92]</p>
+                    <ul class="materi-list">
+                        <li>Bermain dan belajar bersama semua teman tanpa membeda-bedakan latar belakang suku, agama, ataupun status sosial mereka. [cite: 93]</li>
+                        <li>Bekerja sama secara kompak dalam membersihkan kelas saat jadwal piket atau kerja bakti sekolah. [cite: 94]</li>
+                        <li>Mengikuti upacara bendera hari Senin dengan tertib dan khidmat sebagai wujud cinta tanah air. [cite: 95]</li>
+                    </ul>
+
+                    <h3>Subbab 4.5: PENERAPAN SILA KEEMPAT DI SEKOLAH [cite: 96]</h3>
+                    <p>Nilai permusyawaratan pada sila keempat dapat dilakukan siswa saat: [cite: 97]</p>
+                    <ul class="materi-list">
+                        <li>Melakukan musyawarah bersama untuk memilih ketua kelas atau menyusun jadwal piket kebersihan. [cite: 98]</li>
+                        <li>Mau mendengarkan dan menghargai pendapat teman lain saat sedang berdiskusi kelompok di dalam kelas. [cite: 99]</li>
+                        <li>Tidak memaksakan kehendak atau pendapat pribadi kepada orang lain dan menerima hasil keputusan bersama dengan lapang dada. [cite: 100]</li>
+                    </ul>
+
+                    <h3>Subbab 4.6: PENERAPAN SILA KELIMA DI SEKOLAH [cite: 101]</h3>
+                    <p>Nilai keadilan pada sila kelima dapat diterapkan oleh siswa melalui sikap: [cite: 102]</p>
+                    <ul class="materi-list">
+                        <li>Bertindak adil kepada semua teman, tidak pilih kasih, dan menghargai hak-hak orang lain di sekolah. [cite: 103]</li>
+                        <li>Suka berbagi makanan atau fasilitas sekolah secara bergantian dan tertib. [cite: 104]</li>
+                        <li>Menjaga kebersihan dan merawat fasilitas sekolah bersama-sama sebagai bentuk tanggung jawab sosial siswa yang disukai banyak orang. [cite: 105]</li>
+                    </ul>
+
+                    <a href="https://www.canva.com/design/DAHJ5KrJLNM/0ywiACEEhcX9_EENANxi9Q/view" target="_blank" class="resource-btn">Buka Materi Interaktif Canva (Bab 4)</a> [cite: 106]
+
+                    <div class="placeholder-box" style="margin-top: 30px;">
+                        <h4 style="margin-bottom: 10px;">Video Pembelajaran: Menjadi Siswa Pancasila [cite: 111]</h4>
+                        <div class="embed-container">
+                            <iframe src="https://www.youtube.com/embed/q7hp_Y7lJ60" title="Menjadi Siswa Pancasila" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="games" class="bab-content">
+                <div class="materi-header">
+                    <span class="badge">Aktivitas Evaluasi</span>
+                    <h2>GAMES & KUIS EVALUASI</h2>
+                </div>
+                <div class="materi-body">
+                    <p>Waktunya menguji pemahamanmu! Selesaikan permainan dan kuis di bawah ini.</p>
+                    
+                    <h3>1. Puzzle Garuda [cite: 112]</h3>
+                    <p>Latih ketelitianmu dengan menyusun kepingan puzzle berlambang Garuda Pancasila melalui tautan berikut:</p>
+                    <a href="https://jigex.com/HGsJY" target="_blank" class="resource-btn" style="background-color: var(--accent-color); color: var(--text-primary);">Mainkan Puzzle Garuda</a> [cite: 113]
+
+                    <h3 style="margin-top: 30px;">2. Jejak Pancasila</h3>
+                    <p>Mainkan petualangan seru Jejak Pancasila di Zep untuk menemukan makna tersembunyi dari setiap sila!</p>
+                    <a href="https://quiz.zep.us/id/play/47n33J" target="_blank" class="resource-btn" style="background-color: var(--accent-color); color: var(--text-primary);">Mainkan Jejak Pancasila</a> [cite: 114]
+
+                    <div class="placeholder-box" style="margin-top: 40px;">
+                        <h4 style="margin-bottom: 15px;">3. Kuis Interaktif Pancasila</h4>
+                        <div class="embed-container">
+                            <iframe src="https://wordwall.net/id/embed/2a66c53d16ee459cbf3483942da2afaf?themeId=65&templateId=30&fontStackId=0" title="Quiz Wordwall" allowfullscreen></iframe> [cite: 115]
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="main-footer" style="margin-top: 40px;">
+        <div class="container footer-container" style="padding: 0;">
+            <p>&copy; 2026 Panca Explore</p>
+            <p>Kelas C_ PAI/ FSIP</p>
+        </div>
+    </footer>
+
+    <script>
+        function showContent(babId, element) {
+            // Sembunyikan seluruh konten (hilangkan class 'active')
+            let contents = document.querySelectorAll('.bab-content');
+            contents.forEach(function(content) {
+                content.classList.remove('active');
+            });
+            
+            // Hapus penanda aktif (warna tebal) pada semua link sidebar
+            let links = document.querySelectorAll('.subbab-link');
+            links.forEach(function(link) {
+                link.classList.remove('active');
+            });
+            
+            // Tampilkan id konten yang dipilih dan beri penanda aktif di menu
+            document.getElementById(babId).classList.add('active');
+            element.classList.add('active');
+        }
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
